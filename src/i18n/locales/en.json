@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "role": "Full Stack Developer",
+    "description": "I turn ideas into complete, high-performance web applications. From databases to interfaces, focused on quality and best practices.",
+    "yearsExp": "years of experience",
+    "portfolio": "My portfolio",
+    "contact": "Get in touch"
+  },
+  "about": {
+    "title": "About me",
+    "experience": "Experience",
+    "focus": "Focus",
+    "focusValue": "Full Stack",
+    "mainStack": "Main stack",
+    "mainStackValue": "React & Node",
+    "description1": "Full Stack Developer experienced in building scalable, high-performance web applications. I work daily with React, Next.js, Node.js, and TypeScript, always prioritizing clean code, best practices, and quality deliveries.",
+    "description2": "I adapt quickly, enjoy solving complex problems, and I'm always looking to grow. Open to new challenges and ready to contribute as a team player."
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Databases",
+    "testing": "Testing"
+  },
+  "projects": {
+    "title": "Featured projects",
+    "code": "Code",
+    "demo": "Demo",
+    "finance": {
+      "name": "Finance Controller",
+      "description": "Financial management system with income and expense tracking, and real-time balance calculation."
+    },
+    "fintech": {
+      "name": "Fintech",
+      "description": "Fintech dashboard with transaction history for the last 4 months."
+    },
+    "coffee": {
+      "name": "Coffee Shops Tia Rosa",
+      "description": "Fictional coffee shop website with a fully responsive layout."
+    },
+    "dogs": {
+      "name": "Dogs",
+      "description": "Social network for pets with full features and API integration."
+    }
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Available for freelance projects, collaborations, and job opportunities. Get in touch to discuss how I can help.",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "phoneLabel": "Phone",
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Your message",
+    "send": "Send message"
+  }
+}

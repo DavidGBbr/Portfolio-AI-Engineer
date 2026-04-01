@@ -1,14 +1,17 @@
 import React from "react";
 import FadeIn from "./FadeIn";
+import { useLanguage } from "@/i18n/LanguageContext";
 
 const About = () => {
+  const { t } = useLanguage();
+
   const highlights = [
     {
-      label: "Experiência",
+      label: t.about.experience,
       value: `+${new Date().getFullYear() - 2021} anos`,
     },
-    { label: "Foco", value: "Full Stack" },
-    { label: "Stack principal", value: "React & Node" },
+    { label: t.about.focus, value: t.about.focusValue },
+    { label: t.about.mainStack, value: t.about.mainStackValue },
   ];
 
   return (
@@ -16,7 +19,7 @@ const About = () => {
       <div className="max-w-screen-lg mx-auto px-4">
         <FadeIn>
           <h2 className="text-3xl font-bold">
-            Sobre mim
+            {t.about.title}
             <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
           </h2>
         </FadeIn>
@@ -38,18 +41,13 @@ const About = () => {
 
         <FadeIn delay={0.3}>
           <p className="text-neutral-400 text-lg leading-relaxed mt-10 max-w-3xl">
-            Desenvolvedor Full Stack com experiência na construção de aplicações
-            web escaláveis e de alto desempenho. Trabalho com React, Next.js,
-            Node.js e TypeScript no dia a dia, sempre priorizando código limpo,
-            boas práticas e entregas com qualidade.
+            {t.about.description1}
           </p>
         </FadeIn>
 
         <FadeIn delay={0.4}>
           <p className="text-neutral-400 text-lg leading-relaxed mt-4 max-w-3xl">
-            Tenho facilidade de adaptação, gosto de resolver problemas complexos
-            e estou sempre buscando evoluir. Aberto a novos desafios e pronto
-            para contribuir em equipe.
+            {t.about.description2}
           </p>
         </FadeIn>
       </div>

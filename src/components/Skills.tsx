@@ -1,6 +1,7 @@
 import Image from "next/image";
 import React from "react";
 import FadeIn from "./FadeIn";
+import { useLanguage } from "@/i18n/LanguageContext";
 import HtmlImage from "@/assets/skills/html.svg";
 import CssImage from "@/assets/skills/css.svg";
 import JsImage from "@/assets/skills/javascript.svg";
@@ -29,14 +30,16 @@ interface SkillItem {
 }
 
 interface SkillCategory {
-  title: string;
+  titleKey: "frontend" | "backend" | "database" | "testing";
   skills: SkillItem[];
 }
 
 const Skills = () => {
+  const { t } = useLanguage();
+
   const categories: SkillCategory[] = [
     {
-      title: "Frontend",
+      titleKey: "frontend",
       skills: [
         { image: HtmlImage, label: "HTML" },
         { image: CssImage, label: "CSS" },
@@ -51,7 +54,7 @@ const Skills = () => {
       ],
     },
     {
-      title: "Backend",
+      titleKey: "backend",
       skills: [
         { image: NodeImage, label: "Node.js" },
         { image: ExpressImage, label: "Express" },
@@ -60,7 +63,7 @@ const Skills = () => {
       ],
     },
     {
-      title: "Banco de Dados",
+      titleKey: "database",
       skills: [
         { image: MysqlImage, label: "MySQL" },
         { image: PostgreImage, label: "PostgreSQL" },
@@ -71,7 +74,7 @@ const Skills = () => {
       ],
     },
     {
-      title: "Testes",
+      titleKey: "testing",
       skills: [{ image: JestImage, label: "Jest" }],
     },
   ];
@@ -81,17 +84,17 @@ const Skills = () => {
       <div className="max-w-screen-lg mx-auto px-4">
         <FadeIn>
           <h2 className="text-3xl font-bold">
-            Skills
+            {t.skills.title}
             <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
           </h2>
         </FadeIn>
 
         <div className="mt-12 space-y-10">
           {categories.map((category, catIndex) => (
-            <FadeIn key={category.title} delay={0.1 * (catIndex + 1)}>
+            <FadeIn key={category.titleKey} delay={0.1 * (catIndex + 1)}>
               <div>
                 <h3 className="text-sm text-neutral-500 uppercase tracking-wider mb-4">
-                  {category.title}
+                  {t.skills[category.titleKey]}
                 </h3>
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
                   {category.skills.map(({ image, label }) => (

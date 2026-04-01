@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Sobre",
+    "skills": "Skills",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "role": "Desenvolvedor Full Stack",
+    "description": "Transformo ideias em aplicações web completas e performáticas. Do banco de dados à interface, com foco em qualidade e boas práticas.",
+    "yearsExp": "anos de experiência",
+    "portfolio": "Meu portfólio",
+    "contact": "Entre em contato"
+  },
+  "about": {
+    "title": "Sobre mim",
+    "experience": "Experiência",
+    "focus": "Foco",
+    "focusValue": "Full Stack",
+    "mainStack": "Stack principal",
+    "mainStackValue": "React & Node",
+    "description1": "Desenvolvedor Full Stack com experiência na construção de aplicações web escaláveis e de alto desempenho. Trabalho com React, Next.js, Node.js e TypeScript no dia a dia, sempre priorizando código limpo, boas práticas e entregas com qualidade.",
+    "description2": "Tenho facilidade de adaptação, gosto de resolver problemas complexos e estou sempre buscando evoluir. Aberto a novos desafios e pronto para contribuir em equipe."
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Banco de Dados",
+    "testing": "Testes"
+  },
+  "projects": {
+    "title": "Projetos em destaque",
+    "code": "Código",
+    "demo": "Demo",
+    "finance": {
+      "name": "Finance Controller",
+      "description": "Sistema de controle financeiro com adição de receitas e despesas, e balanço calculado em tempo real."
+    },
+    "fintech": {
+      "name": "Fintech",
+      "description": "Dashboard de uma Fintech com histórico de transações dos últimos 4 meses."
+    },
+    "coffee": {
+      "name": "Coffee Shops Tia Rosa",
+      "description": "Site de uma cafeteria fictícia com layout 100% responsivo."
+    },
+    "dogs": {
+      "name": "Dogs",
+      "description": "Rede social para pets com funcionalidades completas e integração a API."
+    }
+  },
+  "contact": {
+    "title": "Entre em contato",
+    "subtitle": "Disponível para projetos freelance, colaborações e oportunidades de trabalho. Entre em contato para discutirmos como posso ajudar.",
+    "emailLabel": "Email",
+    "locationLabel": "Localização",
+    "phoneLabel": "Telefone",
+    "name": "Seu nome",
+    "email": "Seu e-mail",
+    "message": "Sua mensagem",
+    "send": "Enviar mensagem"
+  }
+}

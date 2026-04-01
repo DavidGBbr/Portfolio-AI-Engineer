@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import { LanguageProvider } from "@/i18n/LanguageContext";
 import NavBar from "@/components/NavBar";
 import Home from "@/components/Home";
 import About from "@/components/About";
@@ -11,7 +12,7 @@ import Contact from "@/components/Contact";
 
 const Page = () => {
   return (
-    <div>
+    <LanguageProvider>
       <NavBar />
       <Home />
       <About />
@@ -20,7 +21,7 @@ const Page = () => {
       <Contact />
       <Footer />
       <BackToTop />
-    </div>
+    </LanguageProvider>
   );
 };
 
