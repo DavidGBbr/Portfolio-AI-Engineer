@@ -4,10 +4,10 @@ import { HiMiniArrowUpCircle } from "react-icons/hi2";
 
 const BackToTop = () => {
   return (
-    <Link href="#/" className="bottom-[5%] right-[2%] fixed border-1 ">
+    <Link href="#/" className="fixed bottom-6 right-6">
       <HiMiniArrowUpCircle
-        size={50}
-        className="text-green-700 hover:scale-110 hover:text-green-400 duration-300"
+        size={44}
+        className="text-neutral-700 hover:text-amber-500 transition-colors duration-200"
       />
     </Link>
   );

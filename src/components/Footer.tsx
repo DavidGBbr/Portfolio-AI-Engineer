@@ -2,46 +2,38 @@ import { FaLinkedin, FaGithub } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-primary text-gray-300 py-8 border-t-2 border-green-400 container mx-auto">
-      <div className="container mx-auto text-center">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div className="mb-4">
-            <h3 className="text-lg font-semibold mb-2 text-green-400">
-              Contato
-            </h3>
-            <p>WhatsApp: +55 61 98505-7936</p>
-            <p>Email: davidgomesbrigido@gmail.com</p>
+    <footer className="border-t border-neutral-800">
+      <div className="max-w-screen-lg mx-auto px-4 py-10">
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-6">
+          <div className="text-center sm:text-left">
+            <p className="text-amber-500 font-semibold">David Brigido</p>
+            <p className="text-sm text-neutral-500 mt-1">
+              davidgomesbrigido@gmail.com
+            </p>
           </div>
-          <div className="mb-4">
-            <h3 className="text-lg font-semibold mb-2 text-green-400">
-              Minhas Redes
-            </h3>
-            <div className="flex space-x-4 justify-center">
-              <a
-                href="https://www.linkedin.com/in/david-brigido/"
-                className="text-3xl hover:text-secondary hover:text-green-700 hover:scale-110 duration-300"
-                aria-label="Linkedin"
-                target="_blank"
-              >
-                <FaLinkedin />
-              </a>
-              <a
-                href="https://github.com/DavidGBbr"
-                className="text-3xl hover:text-secondary hover:text-green-700 hover:scale-110 duration-300"
-                aria-label="Github"
-                target="_blank"
-              >
-                <FaGithub />
-              </a>
-            </div>
+          <div className="flex items-center gap-4">
+            <a
+              href="https://www.linkedin.com/in/david-brigido/"
+              target="_blank"
+              aria-label="LinkedIn"
+              className="text-neutral-500 hover:text-amber-500 transition-colors"
+            >
+              <FaLinkedin size={20} />
+            </a>
+            <a
+              href="https://github.com/DavidGBbr"
+              target="_blank"
+              aria-label="GitHub"
+              className="text-neutral-500 hover:text-amber-500 transition-colors"
+            >
+              <FaGithub size={20} />
+            </a>
           </div>
         </div>
-
-        <div className="mt-6">
-          <>
-            &copy; {new Date().getFullYear()} Copyright. Criado por David
-            Brigido.
-          </>
+        <div className="mt-8 pt-6 border-t border-neutral-800/50 text-center">
+          <p className="text-xs text-neutral-600">
+            &copy; {new Date().getFullYear()} David Brigido
+          </p>
         </div>
       </div>
     </footer>

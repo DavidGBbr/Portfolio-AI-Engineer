@@ -1,5 +1,6 @@
 import Image from "next/image";
 import React from "react";
+import FadeIn from "./FadeIn";
 import HtmlImage from "@/assets/skills/html.svg";
 import CssImage from "@/assets/skills/css.svg";
 import JsImage from "@/assets/skills/javascript.svg";
@@ -22,51 +23,89 @@ import ReduxImage from "@/assets/skills/redux.svg";
 import JestImage from "@/assets/skills/jest.svg";
 import PythonImage from "@/assets/skills/python.svg";
 
+interface SkillItem {
+  image: string;
+  label: string;
+}
+
+interface SkillCategory {
+  title: string;
+  skills: SkillItem[];
+}
+
 const Skills = () => {
-  const skillsImages: SkillType[] = [
-    { id: 0, image: HtmlImage, label: "HTML" },
-    { id: 1, image: CssImage, label: "CSS" },
-    { id: 2, image: JsImage, label: "JavaScript" },
-    { id: 3, image: TsImage, label: "TypeScript" },
-    { id: 4, image: JavaImage, label: "Java" },
-    { id: 5, image: ReactImage, label: "React" },
-    { id: 6, image: ReactNativeImage, label: "React Native" },
-    { id: 7, image: NextImage, label: "NextJS" },
-    { id: 8, image: NodeImage, label: "NodeJS" },
-    { id: 9, image: ExpressImage, label: "Express" },
-    { id: 10, image: MysqlImage, label: "MySQL" },
-    { id: 11, image: PostgreImage, label: "PostgreSQL" },
-    { id: 12, image: FirebaseImage, label: "Firebase" },
-    { id: 13, image: MongoImage, label: "MongoDB" },
-    { id: 14, image: SequelizeImage, label: "Sequelize" },
-    { id: 15, image: PrismaImage, label: "Prisma" },
-    { id: 16, image: TailwindImage, label: "TailwindCSS" },
-    { id: 17, image: StyledImage, label: "Styled Components" },
-    { id: 18, image: ReduxImage, label: "Redux" },
-    { id: 19, image: JestImage, label: "Jest" },
-    { id: 20, image: PythonImage, label: "Python" },
+  const categories: SkillCategory[] = [
+    {
+      title: "Frontend",
+      skills: [
+        { image: HtmlImage, label: "HTML" },
+        { image: CssImage, label: "CSS" },
+        { image: JsImage, label: "JavaScript" },
+        { image: TsImage, label: "TypeScript" },
+        { image: ReactImage, label: "React" },
+        { image: ReactNativeImage, label: "React Native" },
+        { image: NextImage, label: "Next.js" },
+        { image: TailwindImage, label: "Tailwind" },
+        { image: StyledImage, label: "Styled Comp." },
+        { image: ReduxImage, label: "Redux" },
+      ],
+    },
+    {
+      title: "Backend",
+      skills: [
+        { image: NodeImage, label: "Node.js" },
+        { image: ExpressImage, label: "Express" },
+        { image: JavaImage, label: "Java" },
+        { image: PythonImage, label: "Python" },
+      ],
+    },
+    {
+      title: "Banco de Dados",
+      skills: [
+        { image: MysqlImage, label: "MySQL" },
+        { image: PostgreImage, label: "PostgreSQL" },
+        { image: MongoImage, label: "MongoDB" },
+        { image: FirebaseImage, label: "Firebase" },
+        { image: SequelizeImage, label: "Sequelize" },
+        { image: PrismaImage, label: "Prisma" },
+      ],
+    },
+    {
+      title: "Testes",
+      skills: [{ image: JestImage, label: "Jest" }],
+    },
   ];
 
   return (
-    <section id="skills" className="min-h-screen w-full">
-      <div className="max-w-screen-lg p-4 py-8 mx-auto flex flex-col justify-center w-full h-full">
-        <div className="pb-8">
-          <h3 className="text-3xl sm:text-4xl font-bold inline border-b-4 border-green-400">
-            Minhas Skills
-          </h3>
-        </div>
+    <section id="skills" className="w-full py-24">
+      <div className="max-w-screen-lg mx-auto px-4">
+        <FadeIn>
+          <h2 className="text-3xl font-bold">
+            Skills
+            <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
+          </h2>
+        </FadeIn>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-20">
-          {skillsImages.map(({ id, image, label }) => (
-            <div
-              key={id}
-              className="bg-[#171717] rounded-lg shadow-md shadow-green-700 p-4 hover:scale-105 duration-300 cursor-pointer flex flex-col justify-center items-center"
-            >
-              <Image src={image} alt={label} className="w-20" />
-              <div className="p-2">
-                <h3 className="text-xl font-semibold h-fit">{label}</h3>
+        <div className="mt-12 space-y-10">
+          {categories.map((category, catIndex) => (
+            <FadeIn key={category.title} delay={0.1 * (catIndex + 1)}>
+              <div>
+                <h3 className="text-sm text-neutral-500 uppercase tracking-wider mb-4">
+                  {category.title}
+                </h3>
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+                  {category.skills.map(({ image, label }) => (
+                    <div
+                      key={label}
+                      className="flex items-center gap-3 p-3 rounded-lg border border-neutral-800 bg-neutral-900/50 hover:border-neutral-700 transition-colors duration-200"
+                    >
+                      <Image src={image} alt={label} className="w-8 h-8" />
+                      <span className="text-sm text-neutral-300">{label}</span>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
+            </FadeIn>
           ))}
         </div>
       </div>

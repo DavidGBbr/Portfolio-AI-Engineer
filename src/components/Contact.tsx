@@ -1,47 +1,58 @@
 import React from "react";
+import FadeIn from "./FadeIn";
 
 const Contact = () => {
   return (
-    <section id="contato" className="min-h-screen w-full">
-      <div className="max-w-screen-lg p-4 py-8 mx-auto flex flex-col justify-center w-full h-full">
-        <div className="pb-8">
-          <h3 className="text-3xl sm:text-4xl font-bold inline border-b-4 border-green-400">
+    <section id="contato" className="w-full py-24">
+      <div className="max-w-screen-lg mx-auto px-4">
+        <FadeIn>
+          <h2 className="text-3xl font-bold">
             Entre em contato
-          </h3>
-        </div>
+            <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
+          </h2>
+          <p className="text-neutral-400 mt-4 max-w-lg">
+            Tem um projeto em mente ou quer trocar uma ideia? Me manda uma
+            mensagem.
+          </p>
+        </FadeIn>
 
-        <div className="flex justify-center items-center mt-20">
+        <FadeIn delay={0.2}>
           <form
             action="https://getform.io/f/4e113f32-6531-48b0-aa23-90c798a629d3"
             method="POST"
-            className="flex flex-col w-full md:grid md:grid-cols-2 md:gap-4"
+            className="mt-10 max-w-2xl space-y-4"
           >
-            <input
-              type="text"
-              name="name"
-              placeholder="Digite seu nome"
-              className="p-2 bg-transparent border-2 border-green-400 rounded-md text-white focus:outline-none"
-            />
-            <input
-              type="email"
-              name="email"
-              placeholder="Digite seu e-mail"
-              className="my-4 md:my-0 p-2 bg-transparent border-2 border-green-400 rounded-md text-white focus:outline-none"
-            />
+            <div className="grid sm:grid-cols-2 gap-4">
+              <input
+                type="text"
+                name="name"
+                placeholder="Seu nome"
+                required
+                className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-amber-500/50 transition-colors"
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Seu e-mail"
+                required
+                className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-amber-500/50 transition-colors"
+              />
+            </div>
             <textarea
               name="mensagem"
-              placeholder="Escreva sua mensagem"
-              rows={10}
-              className="p-2 bg-transparent border-2 border-green-400 rounded-md text-white focus:outline-none md:col-span-2"
-            ></textarea>
-
-            <div className="md:col-span-2 sm:mx-auto">
-              <button className="md:flex md:flex-1 md:justify-center px-12 py-6 mt-8 min-w-full sm:w-96 uppercase font-bold border-[3px] border-green-400 rounded-2xl duration-500 hover:bg-green-400 hover:scale-110">
-                Enviar
-              </button>
-            </div>
+              placeholder="Sua mensagem"
+              rows={6}
+              required
+              className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-amber-500/50 transition-colors resize-none"
+            />
+            <button
+              type="submit"
+              className="px-8 py-3 bg-amber-500 text-black font-medium rounded-lg hover:bg-amber-400 transition-colors duration-200"
+            >
+              Enviar mensagem
+            </button>
           </form>
-        </div>
+        </FadeIn>
       </div>
     </section>
   );

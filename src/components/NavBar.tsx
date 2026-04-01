@@ -15,48 +15,49 @@ const NavBar = () => {
   ];
 
   return (
-    <div className="flex justify-between items-center w-full h-20 px-4 bg-[#171717]">
-      <div>
-        <h1 className="text-xl md:text-3xl text-green-400 font-bold italic ml-2">
+    <nav className="fixed top-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-neutral-800/50">
+      <div className="max-w-screen-lg mx-auto flex justify-between items-center h-16 px-4">
+        <Link href="#" className="text-lg font-semibold text-amber-500">
           David Brigido
-        </h1>
-      </div>
+        </Link>
 
-      <ul className="hidden md:flex">
-        {links.map(({ id, section }) => (
-          <li
-            key={id}
-            className="px-4 cursor-pointer capitalize font-medium text-gray-300 hover:scale-105 hover:text-green-400 duration-200"
-          >
-            <Link href={section === "home" ? "#" : `#${section}`}>
-              {section}
-            </Link>
-          </li>
-        ))}
-      </ul>
-
-      <div
-        onClick={() => setMenu(!menu)}
-        className="cursor-pointer mr-4 z-10 text-gray-300 md:hidden"
-      >
-        {menu ? <FaTimes size={30} /> : <FaBars size={30} />}
-      </div>
-
-      {menu && (
-        <ul className="flex flex-col justify-center items-center absolute top-0 left-0 w-full h-screen bg-gradient-to-b from-[#171717] to-zinc-800 text-gray-500">
+        <ul className="hidden md:flex gap-8">
           {links.map(({ id, section }) => (
-            <Link
-              href={section === "home" ? "#" : `#${section}`}
-              onClick={() => setMenu(!menu)}
-              key={id}
-              className="px-4 cursor-pointer capitalize py-6 text-4xl text-gray-300 hover:text-green-400 duration-200"
-            >
-              {section}
-            </Link>
+            <li key={id}>
+              <Link
+                href={section === "home" ? "#" : `#${section}`}
+                className="text-sm text-neutral-400 hover:text-white transition-colors duration-200 capitalize"
+              >
+                {section}
+              </Link>
+            </li>
           ))}
         </ul>
-      )}
-    </div>
+
+        <button
+          onClick={() => setMenu(!menu)}
+          className="z-50 text-neutral-400 md:hidden"
+          aria-label="Toggle menu"
+        >
+          {menu ? <FaTimes size={24} /> : <FaBars size={24} />}
+        </button>
+
+        {menu && (
+          <div className="fixed inset-0 bg-[#0a0a0a]/95 backdrop-blur-md flex flex-col items-center justify-center md:hidden">
+            {links.map(({ id, section }) => (
+              <Link
+                key={id}
+                href={section === "home" ? "#" : `#${section}`}
+                onClick={() => setMenu(false)}
+                className="py-4 text-2xl text-neutral-300 hover:text-amber-500 transition-colors capitalize"
+              >
+                {section}
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
+    </nav>
   );
 };
 
