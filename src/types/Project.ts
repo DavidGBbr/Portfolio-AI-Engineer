@@ -5,7 +5,6 @@ export interface ProjectType {
   name: string;
   description: string;
   techs: string[];
-  repo: string;
   site: string;
   image: StaticImageData;
 }

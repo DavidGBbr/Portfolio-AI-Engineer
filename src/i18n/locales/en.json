@@ -32,19 +32,14 @@
   },
   "projects": {
     "title": "Featured projects",
-    "code": "Code",
-    "demo": "Demo",
-    "finance": {
-      "name": "Finance Controller",
-      "description": "Financial management system with income and expense tracking, and real-time balance calculation."
+    "visit": "View project",
+    "todoai": {
+      "name": "Todo-IA",
+      "description": "AI-powered task management app that combines productivity with artificial intelligence for truly efficient to-do lists."
     },
     "fintech": {
       "name": "Fintech",
       "description": "Fintech dashboard with transaction history for the last 4 months."
-    },
-    "coffee": {
-      "name": "Coffee Shops Tia Rosa",
-      "description": "Fictional coffee shop website with a fully responsive layout."
     },
     "dogs": {
       "name": "Dogs",

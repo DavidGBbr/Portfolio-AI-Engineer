@@ -32,19 +32,14 @@
   },
   "projects": {
     "title": "Projetos em destaque",
-    "code": "Código",
-    "demo": "Demo",
-    "finance": {
-      "name": "Finance Controller",
-      "description": "Sistema de controle financeiro com adição de receitas e despesas, e balanço calculado em tempo real."
+    "visit": "Ver projeto",
+    "todoai": {
+      "name": "Todo-IA",
+      "description": "Aplicação de gerenciamento de tarefas com inteligência artificial que transforma suas listas em experiências eficientes."
     },
     "fintech": {
       "name": "Fintech",
       "description": "Dashboard de uma Fintech com histórico de transações dos últimos 4 meses."
-    },
-    "coffee": {
-      "name": "Coffee Shops Tia Rosa",
-      "description": "Site de uma cafeteria fictícia com layout 100% responsivo."
     },
     "dogs": {
       "name": "Dogs",
