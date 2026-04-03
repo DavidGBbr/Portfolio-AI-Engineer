@@ -10,9 +10,11 @@ const NavBar = () => {
   const links = [
     { id: 1, section: "home", label: t.nav.home },
     { id: 2, section: "sobre", label: t.nav.about },
-    { id: 3, section: "skills", label: t.nav.skills },
-    { id: 4, section: "projetos", label: t.nav.projects },
-    { id: 5, section: "contato", label: t.nav.contact },
+    { id: 3, section: "ia", label: t.nav.ai },
+    { id: 4, section: "experiencia", label: t.nav.experience },
+    { id: 5, section: "skills", label: t.nav.skills },
+    { id: 6, section: "projetos", label: t.nav.projects },
+    { id: 7, section: "contato", label: t.nav.contact },
   ];
 
   return (

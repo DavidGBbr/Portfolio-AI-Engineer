@@ -23,6 +23,16 @@ import StyledImage from "@/assets/skills/styledcomponents.svg";
 import ReduxImage from "@/assets/skills/redux.svg";
 import JestImage from "@/assets/skills/jest.svg";
 import PythonImage from "@/assets/skills/python.svg";
+import LangChainImage from "@/assets/skills/langchain.svg";
+import OpenAIImage from "@/assets/skills/openai.svg";
+import ClaudeImage from "@/assets/skills/claude.svg";
+import RAGImage from "@/assets/skills/rag.svg";
+import PromptImage from "@/assets/skills/prompt.svg";
+import N8nImage from "@/assets/skills/n8n.svg";
+import BullMQImage from "@/assets/skills/bullmq.svg";
+import RabbitMQImage from "@/assets/skills/rabbitmq.svg";
+import DockerImage from "@/assets/skills/docker.svg";
+import VPSImage from "@/assets/skills/vps.svg";
 
 interface SkillItem {
   image: string;
@@ -30,7 +40,7 @@ interface SkillItem {
 }
 
 interface SkillCategory {
-  titleKey: "frontend" | "backend" | "database" | "testing";
+  titleKey: "frontend" | "backend" | "ai" | "infra" | "database" | "testing";
   skills: SkillItem[];
 }
 
@@ -60,6 +70,27 @@ const Skills = () => {
         { image: ExpressImage, label: "Express" },
         { image: JavaImage, label: "Java" },
         { image: PythonImage, label: "Python" },
+      ],
+    },
+    {
+      titleKey: "ai",
+      skills: [
+        { image: LangChainImage, label: "LangChain" },
+        { image: OpenAIImage, label: "OpenAI API" },
+        { image: ClaudeImage, label: "Claude API" },
+        { image: RAGImage, label: "RAG" },
+        { image: PromptImage, label: "Prompt Eng." },
+        { image: N8nImage, label: "n8n" },
+        { image: PythonImage, label: "Python (AI)" },
+      ],
+    },
+    {
+      titleKey: "infra",
+      skills: [
+        { image: DockerImage, label: "Docker" },
+        { image: VPSImage, label: "VPS / Deploy" },
+        { image: BullMQImage, label: "BullMQ" },
+        { image: RabbitMQImage, label: "RabbitMQ" },
       ],
     },
     {

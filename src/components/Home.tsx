@@ -36,7 +36,7 @@ const Home = () => {
                 {new Date().getFullYear() - 2021} {t.hero.yearsExp}
               </span>
               <span className="hidden sm:inline text-neutral-700">|</span>
-              <span>React, Next.js, Node.js, TypeScript</span>
+              <span>React, Next.js, Node.js, LangChain, LLMs</span>
             </div>
           </FadeIn>
 

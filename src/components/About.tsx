@@ -12,6 +12,7 @@ const About = () => {
     },
     { label: t.about.focus, value: t.about.focusValue },
     { label: t.about.mainStack, value: t.about.mainStackValue },
+
   ];
 
   return (

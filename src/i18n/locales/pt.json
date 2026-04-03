@@ -2,31 +2,86 @@
   "nav": {
     "home": "Home",
     "about": "Sobre",
+    "ai": "IA",
+    "experience": "Experiencia",
     "skills": "Skills",
     "projects": "Projetos",
     "contact": "Contato"
   },
   "hero": {
-    "role": "Desenvolvedor Full Stack",
-    "description": "Transformo ideias em aplicações web completas e performáticas. Do banco de dados à interface, com foco em qualidade e boas práticas.",
-    "yearsExp": "anos de experiência",
-    "portfolio": "Meu portfólio",
+    "role": "Full Stack Developer & AI Engineer",
+    "description": "Construo aplicacoes web inteligentes integrando LLMs, agentes e APIs de IA. Do backend a interface, com foco em solucoes que realmente resolvem problemas.",
+    "yearsExp": "anos de experiencia",
+    "portfolio": "Meu portfolio",
     "contact": "Entre em contato"
   },
   "about": {
     "title": "Sobre mim",
-    "experience": "Experiência",
+    "experience": "Experiencia",
     "focus": "Foco",
-    "focusValue": "Full Stack",
+    "focusValue": "Full Stack + IA",
     "mainStack": "Stack principal",
-    "mainStackValue": "React & Node",
-    "description1": "Desenvolvedor Full Stack com experiência na construção de aplicações web escaláveis e de alto desempenho. Trabalho com React, Next.js, Node.js e TypeScript no dia a dia, sempre priorizando código limpo, boas práticas e entregas com qualidade.",
-    "description2": "Tenho facilidade de adaptação, gosto de resolver problemas complexos e estou sempre buscando evoluir. Aberto a novos desafios e pronto para contribuir em equipe."
+    "mainStackValue": "React, Node & LLMs",
+    "description1": "Engenheiro de IA e Desenvolvedor Full Stack com experiencia construindo sistemas escalaveis, pipelines de automacao inteligente e plataformas orientadas a IA. Atualmente atuo remotamente para uma agencia americana que gerencia mais de $500M em receita publicitaria.",
+    "description2": "Especializado na integracao de LLMs em processos de negocio reais — de agentes autonomos de relatorios a sistemas centralizados de orquestracao de IA. Bacharel em Engenharia de Software pelo IESB."
+  },
+  "aiExperience": {
+    "title": "Experiencia com IA",
+    "subtitle": "Ferramentas e conceitos que utilizo para construir aplicacoes inteligentes",
+    "tools": "Ferramentas & APIs",
+    "concepts": "Conceitos & Tecnicas",
+    "applications": "O que eu construo",
+    "app1": {
+      "title": "Agentes Inteligentes",
+      "description": "Agentes autonomos que executam tarefas complexas usando LLMs, tools e memoria contextual."
+    },
+    "app2": {
+      "title": "Apps com RAG",
+      "description": "Aplicacoes que consultam bases de conhecimento proprias usando embeddings e busca vetorial."
+    },
+    "app3": {
+      "title": "Automacoes com IA",
+      "description": "Pipelines inteligentes que processam, classificam e geram conteudo automaticamente."
+    }
+  },
+  "experience": {
+    "title": "Experiencia",
+    "education": "Formacao",
+    "job1": {
+      "role": "Engenheiro de IA",
+      "company": "8 Figure Agency",
+      "location": "Santa Monica, CA - Remoto",
+      "period": "Set 2025 - Presente",
+      "bullets": [
+        "Desenvolvo solucoes de IA para agencias de publicidade com mais de $500M em receita anual, utilizando LLMs para otimizar fluxos internos.",
+        "Construo agentes de IA que geram automaticamente relatorios de performance para mais de 100 clientes.",
+        "Contribuo com o 'Brain' — sistema centralizado de IA que orquestra operacoes e automatiza decisoes em toda a carteira de clientes.",
+        "Projeto e implemento pipelines de automacao com n8n, RabbitMQ, PostgreSQL e Supabase, integrando modelos de IA."
+      ],
+      "stack": "NestJS, Next.js, TypeScript, Python, n8n, RabbitMQ, PostgreSQL, LangChain, RAG"
+    },
+    "job2": {
+      "role": "Desenvolvedor Full Stack",
+      "company": "Lojas Quero-Quero S.A.",
+      "location": "Rio Grande do Sul - Remoto",
+      "period": "Mar 2024 - Set 2025",
+      "bullets": [
+        "Participei do desenvolvimento de solucoes de IA e automacao para suporte interno em uma das maiores redes varejistas do Brasil (500+ lojas).",
+        "Construi um chatbot inteligente de suporte usando Python, FastAPI, LangChain e LLMs, integrado a interfaces React Native.",
+        "Projetei APIs REST escalaveis com Node.js, TypeORM e PostgreSQL, suportando cargas transacionais de alto volume."
+      ],
+      "stack": "React Native, TypeScript, Node.js, PostgreSQL, Python, FastAPI, LangChain"
+    },
+    "degree": "Bacharelado em Engenharia de Software",
+    "school": "IESB - Brasilia, DF",
+    "schoolPeriod": "Jan 2022 - Dez 2025"
   },
   "skills": {
     "title": "Skills",
     "frontend": "Frontend",
     "backend": "Backend",
+    "ai": "IA & LLMs",
+    "infra": "Infra & Mensageria",
     "database": "Banco de Dados",
     "testing": "Testes"
   },
@@ -35,22 +90,22 @@
     "visit": "Ver projeto",
     "todoai": {
       "name": "Todo-IA",
-      "description": "Aplicação de gerenciamento de tarefas com inteligência artificial que transforma suas listas em experiências eficientes."
+      "description": "Aplicacao de gerenciamento de tarefas com inteligencia artificial que transforma suas listas em experiencias eficientes usando LangChain e LLMs."
     },
     "fintech": {
       "name": "Fintech",
-      "description": "Dashboard de uma Fintech com histórico de transações dos últimos 4 meses."
+      "description": "Dashboard de uma Fintech com historico de transacoes dos ultimos 4 meses."
     },
     "dogs": {
       "name": "Dogs",
-      "description": "Rede social para pets com funcionalidades completas e integração a API."
+      "description": "Rede social para pets com funcionalidades completas e integracao a API."
     }
   },
   "contact": {
     "title": "Entre em contato",
-    "subtitle": "Disponível para projetos freelance, colaborações e oportunidades de trabalho. Entre em contato para discutirmos como posso ajudar.",
+    "subtitle": "Disponivel para projetos freelance, colaboracoes e oportunidades de trabalho com foco em IA e desenvolvimento full stack. Entre em contato para discutirmos como posso ajudar.",
     "emailLabel": "Email",
-    "locationLabel": "Localização",
+    "locationLabel": "Localizacao",
     "phoneLabel": "Telefone",
     "name": "Seu nome",
     "email": "Seu e-mail",
