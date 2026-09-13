@@ -8,20 +8,19 @@ const About = () => {
   const highlights = [
     {
       label: t.about.experience,
-      value: `+${new Date().getFullYear() - 2021} anos`,
+      value: `+${new Date().getFullYear() - 2021} ${t.hero.yearsExp}`,
     },
     { label: t.about.focus, value: t.about.focusValue },
     { label: t.about.mainStack, value: t.about.mainStackValue },
-
   ];
 
   return (
-    <section id="sobre" className="w-full py-24">
+    <section id="sobre" className="w-full py-24 md:py-28 scroll-mt-20">
       <div className="max-w-screen-lg mx-auto px-4">
         <FadeIn>
-          <h2 className="text-3xl font-bold">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
             {t.about.title}
-            <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
+            <span className="block w-14 h-0.5 bg-accent mt-4 rounded-full" />
           </h2>
         </FadeIn>
 
@@ -32,7 +31,7 @@ const About = () => {
                 <p className="text-xs text-neutral-500 uppercase tracking-wider">
                   {item.label}
                 </p>
-                <p className="text-lg font-semibold mt-1 text-amber-500">
+                <p className="text-lg font-semibold mt-2 text-accent">
                   {item.value}
                 </p>
               </div>
@@ -47,7 +46,7 @@ const About = () => {
         </FadeIn>
 
         <FadeIn delay={0.4}>
-          <p className="text-neutral-400 text-lg leading-relaxed mt-4 max-w-3xl">
+          <p className="text-neutral-400 text-lg leading-relaxed mt-5 max-w-3xl">
             {t.about.description2}
           </p>
         </FadeIn>

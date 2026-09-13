@@ -20,7 +20,7 @@ const NavBar = () => {
   return (
     <nav className="fixed top-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-neutral-800/50">
       <div className="max-w-screen-lg mx-auto flex justify-between items-center h-16 px-4">
-        <Link href="#" className="text-lg font-semibold text-amber-500">
+        <Link href="#" className="text-lg font-semibold text-accent">
           David Brigido
         </Link>
 
@@ -68,7 +68,7 @@ const NavBar = () => {
                 key={id}
                 href={section === "home" ? "#" : `#${section}`}
                 onClick={() => setMenu(false)}
-                className="py-4 text-2xl text-neutral-300 hover:text-amber-500 transition-colors"
+                className="py-4 text-2xl text-neutral-300 hover:text-accent transition-colors"
               >
                 {label}
               </Link>

@@ -2,46 +2,71 @@
   "nav": {
     "home": "Home",
     "about": "About",
-    "ai": "AI",
+    "ai": "Focus",
     "experience": "Experience",
     "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact"
   },
   "hero": {
-    "role": "Full Stack Developer & AI Engineer",
-    "description": "I build intelligent web applications integrating LLMs, agents, and AI APIs. From backend to interface, focused on solutions that actually solve problems.",
+    "role": "AI Engineer",
+    "description": "I build reliable LLM systems for production — retrieval, tool calling, evaluation, and observability — so AI features stay inspectable and useful.",
     "yearsExp": "years of experience",
-    "portfolio": "My portfolio",
+    "stack": "TypeScript, Python, RAG, evaluation",
+    "portfolio": "Selected work",
     "contact": "Get in touch"
   },
   "about": {
-    "title": "About me",
+    "title": "About",
     "experience": "Experience",
     "focus": "Focus",
-    "focusValue": "Full Stack + AI",
-    "mainStack": "Main stack",
-    "mainStackValue": "React, Node & LLMs",
-    "description1": "AI Engineer and Full Stack Developer experienced in building scalable systems, intelligent automation pipelines, and AI-driven platforms. Currently working remotely for a US agency managing $500M+ in ad revenue.",
-    "description2": "Specialized in integrating LLMs into real business processes — from autonomous reporting agents to centralized AI orchestration systems. Bachelor's in Software Engineering from IESB."
+    "focusValue": "AI Engineering",
+    "mainStack": "Core stack",
+    "mainStackValue": "TypeScript, Python & LLMs",
+    "description1": "AI Engineer at Open Earth Foundation, building LLM integrations and AI product capabilities for climate software. Previously shipped production AI agents and automation at an advertising agency and a national retailer.",
+    "description2": "I focus on retrieval, evaluation, provenance, and observability so model-backed features can be trusted in real workflows. Bachelor's in Software Engineering from IESB."
   },
   "aiExperience": {
-    "title": "AI Experience",
-    "subtitle": "Tools and concepts I use to build intelligent applications",
+    "title": "Technical focus",
+    "subtitle": "Capabilities I use to ship LLM features that hold up outside a demo.",
     "tools": "Tools & APIs",
-    "concepts": "Concepts & Techniques",
+    "concepts": "Engineering controls",
     "applications": "What I build",
+    "toolItems": [
+      "LangChain",
+      "LangGraph",
+      "OpenAI API",
+      "Claude API",
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "PostgreSQL",
+      "MongoDB",
+      "Weaviate",
+      "AWS",
+      "n8n"
+    ],
+    "conceptItems": [
+      "Reliable LLM systems",
+      "RAG and grounded retrieval",
+      "Tool calling / function calling",
+      "Evaluation of model outputs",
+      "Provenance and source tracing",
+      "Observability for LLM features",
+      "Context window management",
+      "Prompt design"
+    ],
     "app1": {
-      "title": "Intelligent Agents",
-      "description": "Autonomous agents that execute complex tasks using LLMs, tools, and contextual memory."
+      "title": "Reliable LLM systems",
+      "description": "Production LLM features with evaluation, observability, and failure handling so outputs stay inspectable."
     },
     "app2": {
-      "title": "RAG Applications",
-      "description": "Applications that query custom knowledge bases using embeddings and vector search."
+      "title": "RAG systems",
+      "description": "Retrieval pipelines that ground answers in source material using embeddings and vector search."
     },
     "app3": {
-      "title": "AI Automations",
-      "description": "Intelligent pipelines that process, classify, and generate content automatically."
+      "title": "Tool-calling agents",
+      "description": "Agents that call tools and APIs to complete real workflows, not only generate text."
     }
   },
   "experience": {
@@ -49,9 +74,22 @@
     "education": "Education",
     "job1": {
       "role": "AI Engineer",
+      "company": "Open Earth Foundation",
+      "location": "Remote",
+      "period": "Jun 2026 - Present",
+      "bullets": [
+        "Building LLM integrations for climate software so teams can use AI-assisted workflows in production.",
+        "Designing retrieval and grounding flows so model answers stay tied to source material.",
+        "Adding evaluation, provenance, and observability around AI features so outputs can be inspected and improved.",
+        "Shipping AI product capabilities that help users work with complex climate data without exposing internal systems."
+      ],
+      "stack": "TypeScript, Python, LLMs, RAG, evaluation, observability"
+    },
+    "job2": {
+      "role": "AI Engineer",
       "company": "8 Figure Agency",
       "location": "Santa Monica, CA - Remote",
-      "period": "Sep 2025 - Present",
+      "period": "Sep 2025 - May 2026",
       "bullets": [
         "Building AI-powered solutions for ad agencies managing $500M+ in annual revenue, using LLMs to optimize internal workflows.",
         "Developing AI agents that automatically generate performance reports for 100+ clients.",
@@ -60,7 +98,7 @@
       ],
       "stack": "NestJS, Next.js, TypeScript, Python, n8n, RabbitMQ, PostgreSQL, LangChain, RAG"
     },
-    "job2": {
+    "job3": {
       "role": "Full Stack Developer",
       "company": "Lojas Quero-Quero S.A.",
       "location": "Rio Grande do Sul - Remote",
@@ -78,32 +116,30 @@
   },
   "skills": {
     "title": "Skills",
-    "frontend": "Frontend",
+    "ai": "AI & LLM systems",
     "backend": "Backend",
-    "ai": "AI & LLMs",
-    "infra": "Infra & Messaging",
-    "database": "Databases",
-    "testing": "Testing"
+    "frontend": "Frontend",
+    "platform": "Platform"
   },
   "projects": {
-    "title": "Featured projects",
+    "title": "Selected work",
     "visit": "View project",
     "todoai": {
-      "name": "Todo-IA",
-      "description": "AI-powered task management app that combines productivity with artificial intelligence using LangChain and LLMs for truly efficient to-do lists."
+      "name": "Todo IA",
+      "description": "Problem: manage tasks in natural language. I built a LangChain/LangGraph agent that performs CRUD through a NestJS API with JWT auth, Prisma, and PostgreSQL, plus a Next.js client."
     },
     "fintech": {
       "name": "Fintech",
-      "description": "Fintech dashboard with transaction history for the last 4 months."
+      "description": "Problem: read four months of financial history at a glance. I implemented the React/TypeScript dashboard with Recharts charts and client-side routing."
     },
     "dogs": {
       "name": "Dogs",
-      "description": "Social network for pets with full features and API integration."
+      "description": "Problem: a social network for pets with real user flows. I implemented auth, photo upload/feed, comments, and Redux state on top of a REST API."
     }
   },
   "contact": {
     "title": "Get in touch",
-    "subtitle": "Available for freelance projects, collaborations, and job opportunities focused on AI and full stack development. Get in touch to discuss how I can help.",
+    "subtitle": "Open to AI engineering roles and collaborations on reliable LLM systems. Send a note if you want to talk about the work.",
     "emailLabel": "Email",
     "locationLabel": "Location",
     "phoneLabel": "Phone",

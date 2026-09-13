@@ -2,37 +2,28 @@ import Image from "next/image";
 import React from "react";
 import FadeIn from "./FadeIn";
 import { useLanguage } from "@/i18n/LanguageContext";
-import HtmlImage from "@/assets/skills/html.svg";
-import CssImage from "@/assets/skills/css.svg";
-import JsImage from "@/assets/skills/javascript.svg";
 import TsImage from "@/assets/skills/typescript.svg";
-import JavaImage from "@/assets/skills/java.svg";
 import ReactImage from "@/assets/skills/react.svg";
 import ReactNativeImage from "@/assets/skills/reactnative.svg";
 import NextImage from "@/assets/skills/next.svg";
 import NodeImage from "@/assets/skills/node.svg";
 import ExpressImage from "@/assets/skills/express.svg";
-import MysqlImage from "@/assets/skills/mysql.svg";
 import PostgreImage from "@/assets/skills/postgresql.svg";
-import FirebaseImage from "@/assets/skills/firebase.svg";
-import MongoImage from "@/assets/skills/mongodb.svg";
-import SequelizeImage from "@/assets/skills/sequelize.svg";
 import PrismaImage from "@/assets/skills/prisma.svg";
 import TailwindImage from "@/assets/skills/tailwindcss.svg";
-import StyledImage from "@/assets/skills/styledcomponents.svg";
-import ReduxImage from "@/assets/skills/redux.svg";
-import JestImage from "@/assets/skills/jest.svg";
 import PythonImage from "@/assets/skills/python.svg";
 import LangChainImage from "@/assets/skills/langchain.svg";
+import LangGraphImage from "@/assets/skills/langgraph.svg";
 import OpenAIImage from "@/assets/skills/openai.svg";
 import ClaudeImage from "@/assets/skills/claude.svg";
 import RAGImage from "@/assets/skills/rag.svg";
 import PromptImage from "@/assets/skills/prompt.svg";
 import N8nImage from "@/assets/skills/n8n.svg";
-import BullMQImage from "@/assets/skills/bullmq.svg";
 import RabbitMQImage from "@/assets/skills/rabbitmq.svg";
 import DockerImage from "@/assets/skills/docker.svg";
-import VPSImage from "@/assets/skills/vps.svg";
+import MongoImage from "@/assets/skills/mongodb.svg";
+import AwsImage from "@/assets/skills/aws.svg";
+import WeaviateImage from "@/assets/skills/weaviate.svg";
 
 interface SkillItem {
   image: string;
@@ -40,7 +31,7 @@ interface SkillItem {
 }
 
 interface SkillCategory {
-  titleKey: "frontend" | "backend" | "ai" | "infra" | "database" | "testing";
+  titleKey: "frontend" | "backend" | "ai" | "platform";
   skills: SkillItem[];
 }
 
@@ -49,74 +40,57 @@ const Skills = () => {
 
   const categories: SkillCategory[] = [
     {
-      titleKey: "frontend",
+      titleKey: "ai",
       skills: [
-        { image: HtmlImage, label: "HTML" },
-        { image: CssImage, label: "CSS" },
-        { image: JsImage, label: "JavaScript" },
-        { image: TsImage, label: "TypeScript" },
-        { image: ReactImage, label: "React" },
-        { image: ReactNativeImage, label: "React Native" },
-        { image: NextImage, label: "Next.js" },
-        { image: TailwindImage, label: "Tailwind" },
-        { image: StyledImage, label: "Styled Comp." },
-        { image: ReduxImage, label: "Redux" },
+        { image: LangChainImage, label: "LangChain" },
+        { image: LangGraphImage, label: "LangGraph" },
+        { image: RAGImage, label: "RAG" },
+        { image: OpenAIImage, label: "OpenAI API" },
+        { image: ClaudeImage, label: "Claude API" },
+        { image: PromptImage, label: "Prompt Eng." },
+        { image: WeaviateImage, label: "Weaviate" },
       ],
     },
     {
       titleKey: "backend",
       skills: [
+        { image: PythonImage, label: "Python" },
+        { image: PythonImage, label: "FastAPI" },
         { image: NodeImage, label: "Node.js" },
         { image: ExpressImage, label: "Express" },
-        { image: JavaImage, label: "Java" },
-        { image: PythonImage, label: "Python" },
       ],
     },
     {
-      titleKey: "ai",
+      titleKey: "frontend",
       skills: [
-        { image: LangChainImage, label: "LangChain" },
-        { image: OpenAIImage, label: "OpenAI API" },
-        { image: ClaudeImage, label: "Claude API" },
-        { image: RAGImage, label: "RAG" },
-        { image: PromptImage, label: "Prompt Eng." },
-        { image: N8nImage, label: "n8n" },
-        { image: PythonImage, label: "Python (AI)" },
+        { image: TsImage, label: "TypeScript" },
+        { image: ReactImage, label: "React" },
+        { image: NextImage, label: "Next.js" },
+        { image: ReactNativeImage, label: "React Native" },
+        { image: TailwindImage, label: "Tailwind" },
       ],
     },
     {
-      titleKey: "infra",
+      titleKey: "platform",
       skills: [
-        { image: DockerImage, label: "Docker" },
-        { image: VPSImage, label: "VPS / Deploy" },
-        { image: BullMQImage, label: "BullMQ" },
-        { image: RabbitMQImage, label: "RabbitMQ" },
-      ],
-    },
-    {
-      titleKey: "database",
-      skills: [
-        { image: MysqlImage, label: "MySQL" },
         { image: PostgreImage, label: "PostgreSQL" },
-        { image: MongoImage, label: "MongoDB" },
-        { image: FirebaseImage, label: "Firebase" },
-        { image: SequelizeImage, label: "Sequelize" },
         { image: PrismaImage, label: "Prisma" },
+        { image: DockerImage, label: "Docker" },
+        { image: RabbitMQImage, label: "RabbitMQ" },
+        { image: N8nImage, label: "n8n" },
+        { image: MongoImage, label: "MongoDB" },
+        { image: AwsImage, label: "AWS" },
       ],
-    },
-    {
-      titleKey: "testing",
-      skills: [{ image: JestImage, label: "Jest" }],
     },
   ];
 
   return (
-    <section id="skills" className="w-full py-24">
+    <section id="skills" className="w-full py-24 md:py-28 scroll-mt-20">
       <div className="max-w-screen-lg mx-auto px-4">
         <FadeIn>
-          <h2 className="text-3xl font-bold">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
             {t.skills.title}
-            <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
+            <span className="block w-14 h-0.5 bg-accent mt-4 rounded-full" />
           </h2>
         </FadeIn>
 

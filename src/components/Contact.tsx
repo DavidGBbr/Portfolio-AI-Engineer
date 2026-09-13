@@ -27,14 +27,14 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contato" className="w-full py-24">
+    <section id="contato" className="w-full py-24 md:py-28 scroll-mt-20">
       <div className="max-w-screen-lg mx-auto px-4">
         <FadeIn>
-          <h2 className="text-3xl font-bold">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
             {t.contact.title}
-            <span className="block w-12 h-1 bg-amber-500 mt-3 rounded-full" />
+            <span className="block w-14 h-0.5 bg-accent mt-4 rounded-full" />
           </h2>
-          <p className="text-neutral-400 mt-4 max-w-lg">
+          <p className="text-neutral-400 mt-5 max-w-lg leading-relaxed">
             {t.contact.subtitle}
           </p>
         </FadeIn>
@@ -45,7 +45,7 @@ const Contact = () => {
               {contactInfo.map((item) => {
                 const content = (
                   <div className="flex items-start gap-4 p-4 rounded-xl border border-neutral-800 bg-neutral-900/50 hover:border-neutral-700 transition-colors duration-200">
-                    <span className="mt-0.5 text-amber-500">{item.icon}</span>
+                    <span className="mt-0.5 text-accent">{item.icon}</span>
                     <div>
                       <p className="text-sm font-medium text-white">
                         {item.label}
@@ -85,14 +85,14 @@ const Contact = () => {
                   name="name"
                   placeholder={t.contact.name}
                   required
-                  className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-amber-500/50 transition-colors"
+                  className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-accent/50 transition-colors"
                 />
                 <input
                   type="email"
                   name="email"
                   placeholder={t.contact.email}
                   required
-                  className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-amber-500/50 transition-colors"
+                  className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-accent/50 transition-colors"
                 />
               </div>
               <textarea
@@ -100,11 +100,11 @@ const Contact = () => {
                 placeholder={t.contact.message}
                 rows={6}
                 required
-                className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-amber-500/50 transition-colors resize-none"
+                className="w-full px-4 py-3 bg-neutral-900/50 border border-neutral-800 rounded-lg text-white placeholder:text-neutral-600 focus:outline-none focus:border-accent/50 transition-colors resize-none"
               />
               <button
                 type="submit"
-                className="px-8 py-3 bg-amber-500 text-black font-medium rounded-lg hover:bg-amber-400 transition-colors duration-200"
+                className="px-8 py-3 bg-accent text-neutral-950 font-medium rounded-lg hover:bg-accent-hover transition-colors duration-200"
               >
                 {t.contact.send}
               </button>

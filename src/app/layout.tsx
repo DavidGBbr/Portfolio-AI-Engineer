@@ -5,9 +5,9 @@ import "./globals.css";
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: "David Brigido | Desenvolvedor Full Stack",
+  title: "David Brigido | AI Engineer",
   description:
-    "Portfólio de David Brigido — Desenvolvedor Full Stack com experiência em React, Next.js, Node.js e TypeScript.",
+    "AI Engineer building reliable LLM systems — retrieval, evaluation, observability, and production AI product capabilities.",
 };
 
 export default function RootLayout({
@@ -16,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-br">
+    <html lang="en">
       <body className={poppins.className}>{children}</body>
     </html>
   );

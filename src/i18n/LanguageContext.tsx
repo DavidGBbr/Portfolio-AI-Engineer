@@ -4,6 +4,7 @@ import {
   useContext,
   useState,
   useCallback,
+  useEffect,
   ReactNode,
 } from "react";
 import pt from "./locales/pt.json";
@@ -23,11 +24,19 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("pt");
+  const [locale, setLocale] = useState<Locale>("en");
 
   const toggleLocale = useCallback(() => {
-    setLocale((prev) => (prev === "pt" ? "en" : "pt"));
+    setLocale((prev) => {
+      const next = prev === "pt" ? "en" : "pt";
+      document.documentElement.lang = next === "pt" ? "pt-BR" : "en";
+      return next;
+    });
   }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = locale === "pt" ? "pt-BR" : "en";
+  }, [locale]);
 
   return (
     <LanguageContext.Provider

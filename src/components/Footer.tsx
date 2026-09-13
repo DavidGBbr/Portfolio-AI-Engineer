@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="max-w-screen-lg mx-auto px-4 py-10">
         <div className="flex flex-col sm:flex-row justify-between items-center gap-6">
           <div className="text-center sm:text-left">
-            <p className="text-amber-500 font-semibold">David Brigido</p>
+            <p className="text-accent font-semibold">David Brigido</p>
             <p className="text-sm text-neutral-500 mt-1">
               davidgomesbrigido@gmail.com
             </p>
@@ -16,7 +16,7 @@ const Footer = () => {
               href="https://www.linkedin.com/in/david-brigido/"
               target="_blank"
               aria-label="LinkedIn"
-              className="text-neutral-500 hover:text-amber-500 transition-colors"
+              className="text-neutral-500 hover:text-accent transition-colors"
             >
               <FaLinkedin size={20} />
             </a>
@@ -24,7 +24,7 @@ const Footer = () => {
               href="https://github.com/DavidGBbr"
               target="_blank"
               aria-label="GitHub"
-              className="text-neutral-500 hover:text-amber-500 transition-colors"
+              className="text-neutral-500 hover:text-accent transition-colors"
             >
               <FaGithub size={20} />
             </a>

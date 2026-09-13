@@ -2,110 +2,146 @@
   "nav": {
     "home": "Home",
     "about": "Sobre",
-    "ai": "IA",
-    "experience": "Experiencia",
+    "ai": "Foco",
+    "experience": "Experiência",
     "skills": "Skills",
     "projects": "Projetos",
     "contact": "Contato"
   },
   "hero": {
-    "role": "Full Stack Developer & AI Engineer",
-    "description": "Construo aplicacoes web inteligentes integrando LLMs, agentes e APIs de IA. Do backend a interface, com foco em solucoes que realmente resolvem problemas.",
-    "yearsExp": "anos de experiencia",
-    "portfolio": "Meu portfolio",
+    "role": "Engenheiro de IA",
+    "description": "Construo sistemas de LLM confiáveis para produção — recuperação, tool calling, avaliação e observabilidade — para que recursos de IA permaneçam inspecionáveis e úteis.",
+    "yearsExp": "anos de experiência",
+    "stack": "TypeScript, Python, RAG, avaliação",
+    "portfolio": "Trabalho selecionado",
     "contact": "Entre em contato"
   },
   "about": {
-    "title": "Sobre mim",
-    "experience": "Experiencia",
+    "title": "Sobre",
+    "experience": "Experiência",
     "focus": "Foco",
-    "focusValue": "Full Stack + IA",
+    "focusValue": "Engenharia de IA",
     "mainStack": "Stack principal",
-    "mainStackValue": "React, Node & LLMs",
-    "description1": "Engenheiro de IA e Desenvolvedor Full Stack com experiencia construindo sistemas escalaveis, pipelines de automacao inteligente e plataformas orientadas a IA. Atualmente atuo remotamente para uma agencia americana que gerencia mais de $500M em receita publicitaria.",
-    "description2": "Especializado na integracao de LLMs em processos de negocio reais — de agentes autonomos de relatorios a sistemas centralizados de orquestracao de IA. Bacharel em Engenharia de Software pelo IESB."
+    "mainStackValue": "TypeScript, Python e LLMs",
+    "description1": "Engenheiro de IA na Open Earth Foundation, construindo integrações de LLM e capacidades de produto de IA para software climático. Antes disso, entreguei agentes de IA e automação em produção em uma agência de publicidade e em uma rede varejista nacional.",
+    "description2": "Meu foco é recuperação, avaliação, proveniência e observabilidade, para que recursos baseados em modelos possam ser confiáveis em fluxos reais. Bacharel em Engenharia de Software pelo IESB."
   },
   "aiExperience": {
-    "title": "Experiencia com IA",
-    "subtitle": "Ferramentas e conceitos que utilizo para construir aplicacoes inteligentes",
-    "tools": "Ferramentas & APIs",
-    "concepts": "Conceitos & Tecnicas",
+    "title": "Foco técnico",
+    "subtitle": "Capacidades que uso para entregar recursos de LLM que se sustentam fora de uma demo.",
+    "tools": "Ferramentas e APIs",
+    "concepts": "Controles de engenharia",
     "applications": "O que eu construo",
+    "toolItems": [
+      "LangChain",
+      "LangGraph",
+      "OpenAI API",
+      "Claude API",
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "PostgreSQL",
+      "MongoDB",
+      "Weaviate",
+      "AWS",
+      "n8n"
+    ],
+    "conceptItems": [
+      "Sistemas de LLM confiáveis",
+      "RAG e recuperação fundamentada",
+      "Tool calling / function calling",
+      "Avaliação de saídas de modelo",
+      "Proveniência e rastreio de fontes",
+      "Observabilidade de recursos de LLM",
+      "Gestão de janela de contexto",
+      "Design de prompts"
+    ],
     "app1": {
-      "title": "Agentes Inteligentes",
-      "description": "Agentes autonomos que executam tarefas complexas usando LLMs, tools e memoria contextual."
+      "title": "Sistemas de LLM confiáveis",
+      "description": "Recursos de LLM em produção com avaliação, observabilidade e tratamento de falhas para que as saídas permaneçam inspecionáveis."
     },
     "app2": {
-      "title": "Apps com RAG",
-      "description": "Aplicacoes que consultam bases de conhecimento proprias usando embeddings e busca vetorial."
+      "title": "Sistemas RAG",
+      "description": "Pipelines de recuperação que fundamentam respostas em material de origem com embeddings e busca vetorial."
     },
     "app3": {
-      "title": "Automacoes com IA",
-      "description": "Pipelines inteligentes que processam, classificam e geram conteudo automaticamente."
+      "title": "Agentes com tool calling",
+      "description": "Agentes que chamam tools e APIs para completar fluxos reais, não apenas gerar texto."
     }
   },
   "experience": {
-    "title": "Experiencia",
-    "education": "Formacao",
+    "title": "Experiência",
+    "education": "Formação",
     "job1": {
+      "role": "Engenheiro de IA",
+      "company": "Open Earth Foundation",
+      "location": "Remoto",
+      "period": "Jun 2026 - Presente",
+      "bullets": [
+        "Construo integrações de LLM para software climático, para que times usem fluxos assistidos por IA em produção.",
+        "Projeto fluxos de recuperação e fundamentação para que as respostas do modelo permaneçam ligadas ao material de origem.",
+        "Adiciono avaliação, proveniência e observabilidade em recursos de IA para que as saídas possam ser inspecionadas e melhoradas.",
+        "Entrego capacidades de produto de IA que ajudam usuários a trabalhar com dados climáticos complexos sem expor sistemas internos."
+      ],
+      "stack": "TypeScript, Python, LLMs, RAG, avaliação, observabilidade"
+    },
+    "job2": {
       "role": "Engenheiro de IA",
       "company": "8 Figure Agency",
       "location": "Santa Monica, CA - Remoto",
-      "period": "Set 2025 - Presente",
+      "period": "Set 2025 - Mai 2026",
       "bullets": [
-        "Desenvolvo solucoes de IA para agencias de publicidade com mais de $500M em receita anual, utilizando LLMs para otimizar fluxos internos.",
-        "Construo agentes de IA que geram automaticamente relatorios de performance para mais de 100 clientes.",
-        "Contribuo com o 'Brain' — sistema centralizado de IA que orquestra operacoes e automatiza decisoes em toda a carteira de clientes.",
-        "Projeto e implemento pipelines de automacao com n8n, RabbitMQ, PostgreSQL e Supabase, integrando modelos de IA."
+        "Desenvolvi soluções de IA para agências de publicidade com mais de $500M em receita anual, utilizando LLMs para otimizar fluxos internos.",
+        "Construí agentes de IA que geram automaticamente relatórios de performance para mais de 100 clientes.",
+        "Contribuí com o 'Brain' — sistema centralizado de IA que orquestra operações e automatiza decisões em toda a carteira de clientes.",
+        "Projetei e implementei pipelines de automação com n8n, RabbitMQ, PostgreSQL e Supabase, integrando modelos de IA."
       ],
       "stack": "NestJS, Next.js, TypeScript, Python, n8n, RabbitMQ, PostgreSQL, LangChain, RAG"
     },
-    "job2": {
+    "job3": {
       "role": "Desenvolvedor Full Stack",
       "company": "Lojas Quero-Quero S.A.",
       "location": "Rio Grande do Sul - Remoto",
       "period": "Mar 2024 - Set 2025",
       "bullets": [
-        "Participei do desenvolvimento de solucoes de IA e automacao para suporte interno em uma das maiores redes varejistas do Brasil (500+ lojas).",
-        "Construi um chatbot inteligente de suporte usando Python, FastAPI, LangChain e LLMs, integrado a interfaces React Native.",
-        "Projetei APIs REST escalaveis com Node.js, TypeORM e PostgreSQL, suportando cargas transacionais de alto volume."
+        "Participei do desenvolvimento de soluções de IA e automação para suporte interno em uma das maiores redes varejistas do Brasil (500+ lojas).",
+        "Construí um chatbot inteligente de suporte usando Python, FastAPI, LangChain e LLMs, integrado a interfaces React Native.",
+        "Projetei APIs REST escaláveis com Node.js, TypeORM e PostgreSQL, suportando cargas transacionais de alto volume."
       ],
       "stack": "React Native, TypeScript, Node.js, PostgreSQL, Python, FastAPI, LangChain"
     },
     "degree": "Bacharelado em Engenharia de Software",
-    "school": "IESB - Brasilia, DF",
+    "school": "IESB - Brasília, DF",
     "schoolPeriod": "Jan 2022 - Dez 2025"
   },
   "skills": {
     "title": "Skills",
-    "frontend": "Frontend",
+    "ai": "IA e sistemas LLM",
     "backend": "Backend",
-    "ai": "IA & LLMs",
-    "infra": "Infra & Mensageria",
-    "database": "Banco de Dados",
-    "testing": "Testes"
+    "frontend": "Frontend",
+    "platform": "Plataforma"
   },
   "projects": {
-    "title": "Projetos em destaque",
+    "title": "Trabalho selecionado",
     "visit": "Ver projeto",
     "todoai": {
-      "name": "Todo-IA",
-      "description": "Aplicacao de gerenciamento de tarefas com inteligencia artificial que transforma suas listas em experiencias eficientes usando LangChain e LLMs."
+      "name": "Todo IA",
+      "description": "Problema: gerenciar tarefas em linguagem natural. Construí um agente LangChain/LangGraph que executa CRUD por uma API NestJS com JWT, Prisma e PostgreSQL, além de um cliente Next.js."
     },
     "fintech": {
       "name": "Fintech",
-      "description": "Dashboard de uma Fintech com historico de transacoes dos ultimos 4 meses."
+      "description": "Problema: ler quatro meses de histórico financeiro de relance. Implementei o dashboard em React/TypeScript com gráficos Recharts e roteamento no cliente."
     },
     "dogs": {
       "name": "Dogs",
-      "description": "Rede social para pets com funcionalidades completas e integracao a API."
+      "description": "Problema: uma rede social para pets com fluxos reais de usuário. Implementei autenticação, upload/feed de fotos, comentários e estado Redux sobre uma API REST."
     }
   },
   "contact": {
     "title": "Entre em contato",
-    "subtitle": "Disponivel para projetos freelance, colaboracoes e oportunidades de trabalho com foco em IA e desenvolvimento full stack. Entre em contato para discutirmos como posso ajudar.",
+    "subtitle": "Aberto a papéis de engenharia de IA e colaborações em sistemas de LLM confiáveis. Envie uma mensagem se quiser conversar sobre o trabalho.",
     "emailLabel": "Email",
-    "locationLabel": "Localizacao",
+    "locationLabel": "Localização",
     "phoneLabel": "Telefone",
     "name": "Seu nome",
     "email": "Seu e-mail",
