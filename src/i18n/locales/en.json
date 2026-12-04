@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Forward Deployed Engineer",
-    "description": "I build reliable LLM systems for production — retrieval, tool calling, evaluation, and observability — so AI features stay inspectable and useful.",
+    "description": "I build LLM features that hold up in production. I work on retrieval, tool calling, evaluation and monitoring, so teams can see what the model is doing and improve it.",
     "yearsExp": "years of experience",
     "stack": "TypeScript, Python, RAG, evaluation",
     "portfolio": "Selected work",
@@ -94,7 +94,7 @@
         "Worked as a Forward Deployed Engineer, meeting directly with clients to understand their workflows and turn their needs into AI solutions running in production.",
         "Building AI-powered solutions for ad agencies managing $500M+ in annual revenue, using LLMs to optimize internal workflows.",
         "Developing AI agents that automatically generate performance reports for 100+ clients.",
-        "Contributing to 'Brain' — a centralized AI system that orchestrates operations and automates decisions across the entire client portfolio.",
+        "Contributing to Brain, a centralized AI system that orchestrates operations and automates decisions across the entire client portfolio.",
         "Designing and implementing automation pipelines with n8n, RabbitMQ, PostgreSQL, and Supabase, integrating AI models."
       ],
       "stack": "NestJS, Next.js, TypeScript, Python, n8n, RabbitMQ, PostgreSQL, LangChain, RAG"

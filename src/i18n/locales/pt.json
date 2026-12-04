@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Forward Deployed Engineer",
-    "description": "Construo sistemas de LLM confiáveis para produção — recuperação, tool calling, avaliação e observabilidade — para que recursos de IA permaneçam inspecionáveis e úteis.",
+    "description": "Construo recursos de LLM que funcionam em produção. Trabalho com recuperação, tool calling, avaliação e monitoramento, para que o time consiga ver o que o modelo está fazendo e melhorar o resultado.",
     "yearsExp": "anos de experiência",
     "stack": "TypeScript, Python, RAG, avaliação",
     "portfolio": "Trabalho selecionado",
@@ -94,7 +94,7 @@
         "Atuei como Forward Deployed Engineer, participando de reuniões diretamente com clientes para entender seus fluxos e transformar as necessidades deles em soluções de IA em produção.",
         "Desenvolvi soluções de IA para agências de publicidade com mais de $500M em receita anual, utilizando LLMs para otimizar fluxos internos.",
         "Construí agentes de IA que geram automaticamente relatórios de performance para mais de 100 clientes.",
-        "Contribuí com o 'Brain' — sistema centralizado de IA que orquestra operações e automatiza decisões em toda a carteira de clientes.",
+        "Contribuí com o Brain, um sistema centralizado de IA que orquestra operações e automatiza decisões em toda a carteira de clientes.",
         "Projetei e implementei pipelines de automação com n8n, RabbitMQ, PostgreSQL e Supabase, integrando modelos de IA."
       ],
       "stack": "NestJS, Next.js, TypeScript, Python, n8n, RabbitMQ, PostgreSQL, LangChain, RAG"
