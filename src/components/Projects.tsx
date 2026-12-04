@@ -23,7 +23,7 @@ const Projects = () => {
       id: 1,
       key: "todoai",
       techs: ["Next.js", "NestJS", "LangChain", "LangGraph", "Prisma"],
-      site: "https://todoia.gestaoia.cloud/",
+      site: "https://todoia.davidbrigido.com.br/",
       image: TodoaiImage,
     },
     {
