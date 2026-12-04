@@ -9,7 +9,7 @@
     "contact": "Contato"
   },
   "hero": {
-    "role": "Engenheiro de IA",
+    "role": "Forward Deployed Engineer",
     "description": "Construo sistemas de LLM confiáveis para produção — recuperação, tool calling, avaliação e observabilidade — para que recursos de IA permaneçam inspecionáveis e úteis.",
     "yearsExp": "anos de experiência",
     "stack": "TypeScript, Python, RAG, avaliação",
@@ -139,7 +139,7 @@
   },
   "contact": {
     "title": "Entre em contato",
-    "subtitle": "Aberto a papéis de engenharia de IA e colaborações em sistemas de LLM confiáveis. Envie uma mensagem se quiser conversar sobre o trabalho.",
+    "subtitle": "Aberto a vagas de Forward Deployed Engineer e engenharia de IA, e a colaborações em sistemas de LLM confiáveis. Envie uma mensagem se quiser conversar sobre o trabalho.",
     "emailLabel": "Email",
     "locationLabel": "Localização",
     "phoneLabel": "Telefone",

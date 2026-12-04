@@ -9,7 +9,7 @@
     "contact": "Contact"
   },
   "hero": {
-    "role": "AI Engineer",
+    "role": "Forward Deployed Engineer",
     "description": "I build reliable LLM systems for production — retrieval, tool calling, evaluation, and observability — so AI features stay inspectable and useful.",
     "yearsExp": "years of experience",
     "stack": "TypeScript, Python, RAG, evaluation",
@@ -139,7 +139,7 @@
   },
   "contact": {
     "title": "Get in touch",
-    "subtitle": "Open to AI engineering roles and collaborations on reliable LLM systems. Send a note if you want to talk about the work.",
+    "subtitle": "Open to Forward Deployed Engineer and AI engineering roles, and to collaborations on reliable LLM systems. Send a note if you want to talk about the work.",
     "emailLabel": "Email",
     "locationLabel": "Location",
     "phoneLabel": "Phone",

@@ -5,9 +5,9 @@ import "./globals.css";
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: "David Brigido | AI Engineer",
+  title: "David Brigido | Forward Deployed Engineer",
   description:
-    "AI Engineer building reliable LLM systems — retrieval, evaluation, observability, and production AI product capabilities.",
+    "Forward Deployed Engineer shipping reliable LLM systems into real workflows — retrieval, evaluation, observability, and production AI product capabilities.",
 };
 
 export default function RootLayout({
